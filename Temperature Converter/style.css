@@ -1,0 +1,53 @@
+body {
+    font-size: 15pt;
+    background: whitesmoke;
+    display: flex;
+    justify-content: center;
+    color: seagreen;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+p{
+    text-align: center;
+    font-weight: bold;
+}
+
+.temp{
+    background: #beead9;
+    width: 400px;
+    height:200px;
+    padding:10px;
+    border-radius: 20px;
+    box-shadow: 1px 5px 10px grey;
+    margin-top: 20px;
+}
+
+.temp1{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+
+
+.secondbody{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    background: #81bdb5;
+    width: 450px;
+    height: 260px;
+    border-radius: 30px;
+    box-shadow: 1px 5px 10px grey;
+}
+
+input{
+    width: 250px;
+    height: 25px;
+    border-radius: 5px;
+    border-color: #beead9;
+    border-style: inset;
+    padding-left: 10px;
+    font-size: 10px;
+}
